@@ -1,0 +1,16 @@
+.env
+.DS_Store
+.dbg/
+.trae/
+storage/
+vendor/
+node_modules/
+
+# Local dumps and unrelated local documents
+DB DUMP/
+MBA/
+
+# Local test/debug artifacts
+debug-*.md
+*.log
+*.tmp
