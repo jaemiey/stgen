@@ -1,0 +1,4 @@
+first_name,last_name,address_line1,address_line2,city,postal_code,country,reference_no,issue_date,body_paragraph,email,phone
+Anna,Wijaya,"Jl. Sudirman No. 12",Kuningan,Jakarta,12950,Indonesia,REF-2026-0001,2026-07-09,"Thank you for your continued partnership. Please find your July statement attached.",anna@example.com,60123456789
+Budi,Santoso,"Jl. Asia Afrika No. 8",Senayan,Jakarta,10270,Indonesia,REF-2026-0002,2026-07-09,"We are pleased to share your updated membership details with you.",budi@example.com,60129876543
+Clara,Tan,"21 Orchard Road",#08-01,Singapore,238000,Singapore,REF-2026-0003,2026-07-09,"Your annual certificate is now ready. Please retain it for your records.",clara@example.com,6591234567
